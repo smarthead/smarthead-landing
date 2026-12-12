@@ -1,4 +1,5 @@
 import sberSolutionsLogoSVG from '@/assets/images/logos/sber_solutions_logo.svg';
+import veeamLogoSVG from '@/assets/images/logos/veeam_logo.svg';
 import visaLogoSVG from '@/assets/images/logos/visa_logo.svg';
 import ancestryLogoSVG from '@/assets/images/logos/ancestry_logo.svg';
 import ikeaLogoSVG from '@/assets/images/logos/ikea_logo.svg';
@@ -30,6 +31,7 @@ import diageoLogoSVG from '@/assets/images/logos/diageo_logo.svg';
 
 const imagesRu = [
     sberSolutionsLogoSVG,
+    veeamLogoSVG,
     visaLogoSVG,
     ancestryLogoSVG,
     ikeaLogoSVG,

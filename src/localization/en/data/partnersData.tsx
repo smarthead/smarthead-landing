@@ -1,3 +1,4 @@
+import veeamLogoSVG from '@/assets/images/logos/veeam_logo.svg';
 import visaLogoSVG from '@/assets/images/logos/visa_logo.svg';
 import ancestryLogoSVG from '@/assets/images/logos/ancestry_logo.svg';
 import ikeaLogoSVG from '@/assets/images/logos/ikea_logo.svg';
@@ -22,6 +23,7 @@ import kelloggsLogoSVG from '@/assets/images/logos/kelloggs_logo.svg';
 import panasonicLogoSVG from '@/assets/images/logos/panasonic_logo.svg';
 
 const imagesEn = [
+    veeamLogoSVG,
     visaLogoSVG,
     ancestryLogoSVG,
     ikeaLogoSVG,
